@@ -66,6 +66,7 @@ markers:
   - {type: punctuation, offset: 43, content: (, id: KR3j0002_CHANT_010-bkkpn26}
   - {type: variant, offset: 43, length: 1, content: 正, WYG: ''}
   - {type: variant, offset: 43, length: 1, content: 正, krp: ''}
+  - {type: voice, offset: 43, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 44, content: ), id: KR3j0002_CHANT_010-bkkpn27}
   - {type: punctuation, offset: 47, content: 。, id: KR3j0002_CHANT_010-bkkpn28}
   - {type: 'tls:seg-end', offset: 47, content: '', id: KR3j0002_CHANT_010-3a.2_end}
@@ -5095,4 +5096,4 @@ markers:
   - {type: page-break, offset: 5739, content: '', id: KR3j0002_WYG_010-18b, image: WYG0848/WYG0848-0105b.png}
   - {type: variant, offset: 5739, length: 0, content: '', krp: 墨子卷十}
   back: []
-hash: sha256:9bca5210239f30ce6068f756a21ba9b05cfcd82ede045104fe3cd48de8630797
+hash: sha256:e53b75a70290c46bd46450fd75d29cb4b722e87f4a66213e804084e2a6db8698

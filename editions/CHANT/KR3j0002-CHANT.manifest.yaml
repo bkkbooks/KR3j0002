@@ -47,7 +47,7 @@ assets:
   - {seq: 7, role: markers, filename: assets/KR3j0002_007-CHANT.markers.yaml, hash: 'sha256:5cbc3deb98ffee3e484db0631a84a25721ccbdedc3cd1c077ef4ddfa4718aa0c'}
   - {seq: 8, role: markers, filename: assets/KR3j0002_008-CHANT.markers.yaml, hash: 'sha256:ee48c70396a958741f0f981b3227851b074cfac6cd894260523edf542bc2d26b'}
   - {seq: 9, role: markers, filename: assets/KR3j0002_009-CHANT.markers.yaml, hash: 'sha256:3c4935b3562ea079f8aa2b44a153619544a864d08f5dfd65b10426ff3504277e'}
-  - {seq: 10, role: markers, filename: assets/KR3j0002_010-CHANT.markers.yaml, hash: 'sha256:d41db6ac750d9e6f42c35323d6e8a126d2f88165c2950fa19ef1270a0b124205'}
+  - {seq: 10, role: markers, filename: assets/KR3j0002_010-CHANT.markers.yaml, hash: 'sha256:2b5664294e395a3d59a2819bbea9d6cbe6b743e1142147b645ad8e07d2c05a25'}
   - {seq: 11, role: markers, filename: assets/KR3j0002_011-CHANT.markers.yaml, hash: 'sha256:7be5bff6d47393529374be7b5b963d5ce819e41c57a2c00d48eb587dcea07ec1'}
   - {seq: 12, role: markers, filename: assets/KR3j0002_012-CHANT.markers.yaml, hash: 'sha256:a556c8093812c5edd60603e2b15c70012cdf54dc7428fb6cfb54b7ff8ba255da'}
   - {seq: 13, role: markers, filename: assets/KR3j0002_013-CHANT.markers.yaml, hash: 'sha256:9cd46755922dceaeebeb09be97ccd2dcdcb7e26eb5631fd2de362a1cfd1be395'}
@@ -204,4 +204,4 @@ table_of_contents:
   label: 墨子卷十五
   type: section
   level: 1
-hash: sha256:e17045f23386a5eb2a6e9cbf9a7872e0a7dbc088c3932b1e2ef50869ad150d5c
+hash: sha256:de5a8341bded3eb76931ec2dd9356639d130ef2af5b4ff6c197b3834e8c95a4a
